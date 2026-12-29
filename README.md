@@ -3,19 +3,19 @@
   <img src="assets/header.svg" width="100%" alt="Hi, I'm Dev Ansh Pandey. AI and machine learning, web and app development.">
 </picture>
 
-I’m a **B.Tech student in Information Technology at NIT Jalandhar** (Class of 2029). I build web apps and explore AI and machine learning.
+I’m a **B.Tech student in Information Technology at NIT Jalandhar** (Class of 2029). I build web apps and explore AI/ML.
 
-My favorite project so far started with a question. **Could two phones run one neural network together?**
+**Could two phones run one neural network together?** My team and I built HiveGPT to find out.
 
 ## 🚀 Featured projects
 
 | Project | What I built |
 | :--- | :--- |
-| **[HiveGPT](https://github.com/devanshpandey2077-cyber/Minmol_p2p_inference-)** · [Demo](https://golden-jelly-c3fd07.netlify.app/) | My team and I split a transformer across two phones. Each runs three layers and shares results over WebRTC. |
-| **[Hinglish Classifier](https://github.com/devanshpandey2077-cyber/hinglish-ai-classifier)** · [Preview](https://hinglish-ai-classifier.vercel.app/) | A React and FastAPI app that explores how to tell friendly teasing from hostility in mixed Hindi and English messages. |
+| **[HiveGPT](https://github.com/devanshpandey2077-cyber/Minmol_p2p_inference-)**<br>[Demo ↗](https://golden-jelly-c3fd07.netlify.app/) | A browser demo that splits a transformer between two phones. Each runs three layers and sends results over WebRTC. |
+| **[Hinglish Classifier](https://github.com/devanshpandey2077-cyber/hinglish-ai-classifier)**<br>[Preview ↗](https://hinglish-ai-classifier.vercel.app/) | A React and FastAPI app that explores how to tell friendly teasing from hostility in mixed Hindi and English messages. |
 | **[MNIST Draw](https://github.com/devanshpandey2077-cyber/Mnist)** | A drawing canvas that crops and centers each digit before a TensorFlow.js model predicts what you wrote. |
-| **[Neatly](https://github.com/devanshpandey2077-cyber/casual_assignment_platform)** · [Demo](https://casualassignmentplatform.vercel.app/) | An assignment editor that saves drafts locally and exports answers with screenshots to Word or PDF. |
-| **[IronFlow](https://github.com/devanshpandey2077-cyber/Working-gym-website-and-calorie-calculator)** · [Demo](https://not-gym-website.vercel.app/) | A workout planner for choosing a training split, logging sessions, and estimating daily calorie needs. |
+| **[Neatly](https://github.com/devanshpandey2077-cyber/casual_assignment_platform)**<br>[Demo ↗](https://casualassignmentplatform.vercel.app/) | An assignment editor that saves drafts locally and exports answers with screenshots to Word or PDF. |
+| **[IronFlow](https://github.com/devanshpandey2077-cyber/Working-gym-website-and-calorie-calculator)**<br>[Demo ↗](https://not-gym-website.vercel.app/) | A workout planner for choosing a training split, logging sessions, and estimating daily calorie needs. |
 
 ## 🛠️ My toolkit
 
@@ -43,6 +43,6 @@ My favorite project so far started with a question. **Could two phones run one n
 
 I’m open to **research internships** and **AI/ML collaborations**, especially in natural language processing and continual learning.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-106965?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dev-ansh-pandey.skywalker990.chatgpt.site/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-106965?style=for-the-badge)](https://dev-ansh-pandey.skywalker990.chatgpt.site/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dev-ansh-pandey-21429b387/)
-[![Gmail](https://img.shields.io/badge/Gmail-B93932?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devanshpandey2077@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-B93932?style=for-the-badge)](mailto:devanshpandey2077@gmail.com)
